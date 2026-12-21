@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img">
+<title>How I approach AI projects</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#102A50"/><stop offset="1" stop-color="#08162D"/></linearGradient><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8BB8FF" opacity=".12"/></pattern></defs>
+<rect x="1" y="1" width="958" height="206" rx="13" fill="url(#g)" stroke="#334D75" stroke-width="2"/>
+<rect x="590" y="1" width="368" height="82" rx="13" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="28" y="37" font-size="13" letter-spacing="2" font-weight="700" fill="#8BB8FF">MY APPROACH</text>
+<text x="28" y="67" font-size="24" font-weight="700" fill="#F0F5FF">From a business need to a useful AI system</text>
+<g font-size="13" fill="#C9DBF5" text-anchor="middle">
+<g><rect x="27" y="91" width="164" height="85" rx="9" fill="#122C50" stroke="#5074A2"/><circle cx="50" cy="111" r="4" fill="#8BB8FF"/><text x="109" y="125" font-size="18" font-weight="700" fill="#F0F5FF">Discover</text><text x="109" y="148">Problem &amp; users</text></g>
+<path d="M195 134h17m-5 -5 5 5 -5 5" fill="none" stroke="#8BB8FF" stroke-width="2"/>
+<g><rect x="213" y="91" width="164" height="85" rx="9" fill="#122C50" stroke="#5074A2"/><circle cx="236" cy="111" r="4" fill="#8BB8FF"/><text x="295" y="125" font-size="18" font-weight="700" fill="#F0F5FF">Design</text><text x="295" y="148">Workflow &amp; constraints</text></g>
+<path d="M381 134h17m-5 -5 5 5 -5 5" fill="none" stroke="#8BB8FF" stroke-width="2"/>
+<g><rect x="399" y="91" width="164" height="85" rx="9" fill="#122C50" stroke="#5074A2"/><circle cx="422" cy="111" r="4" fill="#8BB8FF"/><text x="481" y="125" font-size="18" font-weight="700" fill="#F0F5FF">Build</text><text x="481" y="148">Models, APIs &amp; data</text></g>
+<path d="M567 134h17m-5 -5 5 5 -5 5" fill="none" stroke="#8BB8FF" stroke-width="2"/>
+<g><rect x="585" y="91" width="164" height="85" rx="9" fill="#122C50" stroke="#5074A2"/><circle cx="608" cy="111" r="4" fill="#8BB8FF"/><text x="667" y="125" font-size="18" font-weight="700" fill="#F0F5FF">Evaluate</text><text x="667" y="148">Outputs &amp; risks</text></g>
+<path d="M753 134h17m-5 -5 5 5 -5 5" fill="none" stroke="#C5AFFF" stroke-width="2"/>
+<g><rect x="771" y="91" width="164" height="85" rx="9" fill="#182C50" stroke="#C5AFFF"/><circle cx="794" cy="111" r="4" fill="#C5AFFF"/><text x="853" y="125" font-size="18" font-weight="700" fill="#F0F5FF">Measure</text><text x="853" y="148">Business value</text></g>
+</g></g></svg>

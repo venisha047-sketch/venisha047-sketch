@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="139" viewBox="0 0 960 139" role="img">
+<title>OpenAI Agents SDK Python issue report #6819</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#102A50"/><stop offset="1" stop-color="#08162D"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="137" rx="13" fill="url(#g)" stroke="#334D75" stroke-width="2"/>
+<rect x="26" y="27" width="60" height="60" rx="10" fill="#132D51" stroke="#8BB8FF"/><g fill="none" stroke="#8BB8FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="56" cy="57" r="17"/><path d="m49 57 5 5 10-11"/></g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="108" y="38" font-size="12" letter-spacing="1.5" font-weight="700" fill="#8BB8FF">OPEN SOURCE · ISSUE REPORT</text>
+<text x="108" y="68" font-size="24" font-weight="700" fill="#F0F5FF">OpenAI Agents SDK (Python) #6819</text>
+<text x="108" y="94" font-size="16" fill="#C9DBF5">Reproducible schema mismatch · Minimal local test · Workaround</text>
+<text x="108" y="118" font-size="13" font-weight="700" fill="#C5AFFF">CLOSED ISSUE · VIEW REPORT →</text>
+</g></svg>

@@ -9,7 +9,7 @@ I build applied AI prototypes at the intersection of business, data science and 
 
 I'm finishing my M.S. in Data Science and exploring Applied AI Engineer, AI Solutions Engineer and Forward Deployed Engineer opportunities.
 
-**My approach:** Understand the business problem → design the workflow → build the solution → validate its outputs → define how to measure value.
+<img src="profile/assets/process.svg" width="100%" alt="My approach: discover the problem and users, design the workflow, build the AI system, evaluate outputs and risks, and measure business value." />
 
 ## Explore the AI Build Lab
 
@@ -82,6 +82,11 @@ Select a project card to review its source or documentation. These are personal 
 
 ## My technical toolkit
 
+<img src="profile/assets/toolkit.svg" width="100%" alt="Technical toolkit: applied AI, application engineering, data and analytics, engineering and evaluation, and business implementation." />
+
+<details>
+<summary>Technical skills in text</summary>
+
 | Area | Tools and practices |
 | :--- | :--- |
 | **Applied AI** | Gemini API, Claude, structured model outputs, prompt design, multi-agent workflows |
@@ -90,10 +95,11 @@ Select a project card to review its source or documentation. These are personal 
 | **Engineering practices** | Input validation, error handling, caching, mock-based testing, documentation |
 | **Business implementation** | Requirements analysis, workflow mapping, AI opportunity assessment, human oversight, pilot evaluation |
 
+</details>
+
 ## Open-source work
 
-**OpenAI Agents SDK (Python)**  
-[Issue #6819](https://github.com/openai/openai-agents-python/issues/6819) · Closed issue report
+<a href="https://github.com/openai/openai-agents-python/issues/6819"><img src="profile/assets/contribution.svg" width="100%" alt="OpenAI Agents SDK Python issue #6819: closed issue report with a minimal reproduction, schema-validation evidence and workaround. Click to view the report." /></a>
 
 Reported a reproducible mismatch between the schema advertised by `@function_tool` and how a Pydantic `AliasPath` argument reached the handler. The report includes a minimal local reproduction, version details, schema-validation evidence and a workaround. This is a bug report, not a claim of an accepted code contribution.
 
